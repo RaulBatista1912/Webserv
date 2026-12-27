@@ -1,6 +1,6 @@
 name=Alessio score=3200
 name=testlinux score=777
-name=caca score=1700
+name=player score=1700
 name=Alessio score=3210
 name=Alessio score=3333
 name=Alessio score=4567
@@ -11,6 +11,6 @@ name=daniel score=0
 name=E9K score=0
 name=E9K score=0
 name=asdasd score=0
-name=caca score=1700
+name=player score=1700
 name=dasdsad score=0
-name=caca score=100
+name=player score=100

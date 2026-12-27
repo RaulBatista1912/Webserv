@@ -92,7 +92,7 @@ POST text: curl -X POST http://localhost:8080/test.txt -d "hello"
 
 POST image: curl -X POST -F "file=@chemin/vers/image.png" http://localhost:8080/uploads/
 
-POST login: curl -c cookies.txt -X POST http://localhost:8080/login -d "user=caca"
+POST login: curl -c cookies.txt -X POST http://localhost:8080/login -d "user=alice"
 
 POST profile: curl -b cookies.txt http://localhost:8080/profile
 

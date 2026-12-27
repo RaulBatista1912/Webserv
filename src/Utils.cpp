@@ -50,7 +50,7 @@ std::string getContentType(const std::string &path)
 bool	isTemporaryAcceptError(int err) {
 	return (err == EINTR || err == EAGAIN || err == EWOULDBLOCK);
 }
-// extrait le user caca depuis user=caca&age=42
+// extrait le user alice depuis user=alice&age=42
 std::string extractQueryParam(const std::string& query, const std::string& key) {
 	size_t pos = query.find(key + "=");
 
